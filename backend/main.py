@@ -58,7 +58,7 @@ async def lifespan(app: FastAPI):
 # ─── FastAPI App ──────────────────────────────────────────────────
 app = FastAPI(
     title=settings.APP_NAME,
-    description="Intelligent Document Assistant — Local Multimodal RAG",
+    description="Sentinel Search Program — Local Multimodal RAG",
     version="1.0.0",
     lifespan=lifespan,
 )

@@ -1,7 +1,7 @@
 {
   "name": "synapse",
   "version": "1.0.0",
-  "description": "Synapse — Local multimodal knowledge search powered by AI",
+  "description": "Sentinel Search Program — Local multimodal knowledge search powered by AI",
   "main": "electron/main.js",
   "scripts": {
     "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:electron\"",
@@ -21,7 +21,7 @@
   },
   "build": {
     "appId": "com.synapse.app",
-    "productName": "Synapse",
+    "productName": "Sentinel Search Program",
     "directories": {
       "output": "release"
     },

@@ -1,12 +1,12 @@
-# Synapse — Local Multimodal Knowledge Search
+# Sentinel Search Program — Local Multimodal Knowledge Search
 
-Synapse is a next-generation local knowledge retrieval system that allows you to search across your documents, images, and audio files using natural language. It combines the power of vector search, multimodal embeddings, and local RAG (Retrieval-Augmented Generation) to give you a private, intelligent interface to your data.
+Sentinel Search Program is a next-generation local knowledge retrieval system that allows you to search across your documents, images, and audio files using natural language. It combines the power of vector search, multimodal embeddings, and local RAG (Retrieval-Augmented Generation) to give you a private, intelligent interface to your data.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Status](https://img.shields.io/badge/status-development-orange.svg)
 
 ## 🎯 Goal
-Traditional search relies on keywords and metadata. **Synapse** aims to understand the *content* and *context* of your data. Whether it's a specific paragraph in a PDF, an object in a photo, or a spoken phrase in an audio recording, Synapse finds it instantly — without ever sending your data to the cloud.
+Traditional search relies on keywords and metadata. **Sentinel Search Program** aims to understand the *content* and *context* of your data. Whether it's a specific paragraph in a PDF, an object in a photo, or a spoken phrase in an audio recording, Sentinel Search Program finds it instantly — without ever sending your data to the cloud.
 
 ## ✨ Key Features
 - **Multimodal Retrieval**: Search through text, images, and audio using a single unified query interface.

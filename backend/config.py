@@ -7,7 +7,7 @@ class Settings(BaseSettings):
     """Application settings — all local, no cloud keys required by default."""
 
     # ─── Paths ────────────────────────────────────────────────────
-    APP_NAME: str = "Synapse"
+    APP_NAME: str = "Sentinel Search Program"
     DATA_DIR: Path = Path(os.path.dirname(os.path.abspath(__file__))) / "data"
     QDRANT_PATH: str = ""  # Set dynamically from DATA_DIR
 
