@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+**/node_modules/
+__pycache__/
+**/*.pyc
+**/*.pyo
+.venv/
+venv/
+env/
+**/venv/
+**/.venv/
+
+# App data & Models
+data/
+backend/data/
+**/models/*.bin
+**/models/*.pt
+**/models/*.onnx
+*.db
+*.sqlite
+
+# Build output
+dist/
+build/
+out/
+release/
+frontend/dist/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
